@@ -5,7 +5,8 @@ on:
     types: [opened, synchronize, reopened]
 
 jobs:
-  label:
+  pr-labeler:
+    name: Pull Request Labeler
     permissions:
       contents: read
       pull-requests: write
